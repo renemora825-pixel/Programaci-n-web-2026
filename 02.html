@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae - Elias Mora</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background-color: #ffffff;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+            border-bottom: 4px solid #1e3c72;
+        }
+        
+        header h1 {
+            font-size: 36px;
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+        
+        .job-title {
+            font-size: 16px;
+            font-weight: 300;
+            opacity: 1;
+            margin-bottom: 20px;
+            color: white;
+        }
+        
+        .profile-photo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid white;
+            object-fit: cover;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+        
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            font-size: 14px;
+            margin-top: 15px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .contact-item strong {
+            color: #ecf0f1;
+        }
+        
+        .main-content {
+            padding: 40px;
+        }
+        
+        section {
+            margin-bottom: 35px;
+        }
+        
+        section:last-child {
+            margin-bottom: 0;
+        }
+        
+        h2 {
+            font-size: 18px;
+            color: #1e3c72;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #2a5298;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        h3 {
+            font-size: 15px;
+            color: #2c3e50;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+        
+        .job, .education-item {
+            background-color: #f8f9fa;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-left: 4px solid #2a5298;
+            border-radius: 4px;
+        }
+        
+        .job:last-child, .education-item:last-child {
+            margin-bottom: 0;
+        }
+        
+        .date-location {
+            font-size: 13px;
+            color: #7f8c8d;
+            font-style: italic;
+            margin-bottom: 8px;
+        }
+        
+        .job-description {
+            font-size: 14px;
+            color: #555;
+            line-height: 1.5;
+        }
+        
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+            color: #555;
+            font-size: 14px;
+        }
+        
+        li:before {
+            content: "▪";
+            position: absolute;
+            left: 0;
+            color: #2a5298;
+            font-weight: bold;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        .skill-category {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 4px;
+            border-left: 4px solid #2a5298;
+        }
+        
+        .skill-category strong {
+            color: #1e3c72;
+            display: block;
+            margin-bottom: 8px;
+        }
+        
+        p {
+            color: #555;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        
+        @media (max-width: 600px) {
+            header {
+                padding: 25px 20px;
+            }
+            
+            header h1 {
+                font-size: 28px;
+            }
+            
+            .main-content {
+                padding: 25px;
+            }
+            
+            .contact-info {
+                grid-template-columns: 1fr;
+            }
+            
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+    
+            <h1>ELIAS MORA</h1>
+            <p class="job-title">Desarrollador Frontend & Especialista en Maquetación Web</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <strong>📍 Ubicación:</strong>
+                    <span>Villarrica, Paraguay</span>
+                </div>
+                <div class="contact-item">
+                    <strong>📧 Correo:</strong>
+                    <span>elias.mora@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <strong>📱 Teléfono:</strong>
+                    <span>+595 975-943-175</span>
+                </div>
+                <div class="contact-item">
+                    <strong>💼 LinkedIn:</strong>
+                    <span>linkedin.com/in/elias-mora</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <!-- Resumen Profesional -->
+            <section>
+                <h2>Resumen Profesional</h2>
+                <p>Desarrollador Frontend con sólida experiencia en creación de interfaces web modernas, responsivas y accesibles. Especialista en maquetación con HTML5 y CSS3, con enfoque en diseño limpio, código mantenible y experiencia de usuario optimizada. Apasionado por la implementación de mejores prácticas en desarrollo web y automatización de procesos.</p>
+            </section>
+
+            <!-- Experiencia Laboral -->
+            <section>
+                <h2>Experiencia Laboral</h2>
+                <div class="job">
+                    <h3>Desarrollador Avanzado & Jefe de Despacho</h3>
+                    <div class="date-location">Itaipu Binacional | Enero 2025 - Presente</div>
+                    <div class="job-description">
+                        <ul>
+                            <li>Desarrollo de interfaces frontend responsivas utilizando HTML5 y CSS3</li>
+                            <li>Implementación de layouts complejos con Flexbox y CSS Grid</li>
+                            <li>Coordinación de despacho y supervisión de procesos internos</li>
+                            <li>Optimización de flujos de trabajo mediante automatización</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Educación -->
+            <section>
+                <h2>Formación Académica</h2>
+                <div class="education-item">
+                    <h3>Ingeniería en Sistemas Informáticos</h3>
+                    <div class="date-location">Universidad Nacional de Villarrica, Paraguay </div>
+                </div>
+                <div class="education-item">
+                    <h3>Certificación en Desarrollo Web</h3>
+                    <div class="date-location">Curso externo de la Facultad Politécnica, UNVES | 2020</div>
+                    <p>Especialización en maquetación web, diseño responsivo y mejores prácticas front-end</p>
+                </div>
+            </section>
+
+            <!-- Habilidades Técnicas -->
+            <section>
+                <h2>Habilidades Técnicas</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <strong>🔧 Lenguajes & Frameworks</strong>
+                        <ul>
+                            <li>HTML5</li>
+                            <li>CSS3 (Flexbox, Grid, Animations)</li>
+                            <li>JavaScript Básico</li>
+                            <li>Responsive Design</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <strong>🛠️ Herramientas & Tecnologías</strong>
+                        <ul>
+                            <li>Visual Studio Code</li>
+                            <li>Git & GitHub</li>
+                            <li>Automatización con n8n</li>
+                            <li>Diseño Web (UI/UX)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Competencias Blandas -->
+            <section>
+                <h2>Competencias Blandas</h2>
+                <ul>
+                    <li><strong>Liderazgo:</strong> Capacidad de coordinación y supervisión de equipos</li>
+                    <li><strong>Comunicación:</strong> Excelente capacidad de comunicación escrita y verbal</li>
+                    <li><strong>Resolución de Problemas:</strong> Pensamiento analítico y creativo</li>
+                    <li><strong>Trabajo en Equipo:</strong> Colaboración efectiva en ambientes multidisciplinarios</li>
+                    <li><strong>Adaptabilidad:</strong> Rápida asimilación de nuevas tecnologías y metodologías</li>
+                </ul>
+            </section>
+
+            <!-- Idiomas -->
+            <section>
+                <h2>Idiomas</h2>
+                <ul>
+                    <li><strong>Español:</strong> Nativo</li>
+                    <li><strong>Inglés:</strong> Intermedio</li>
+                    <li><strong>Guaraní:</strong> Nativo</li>
+                </ul>
+            </section>
+        </div>
+    </div>
+</body>
+</html>
